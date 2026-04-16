@@ -1,0 +1,18 @@
+SafeTooth Setup for XAMPP
+
+1. Copy the safetooth folder into your XAMPP htdocs directory.
+2. Start Apache and MySQL in XAMPP Control Panel.
+3. Open phpMyAdmin and import database/schema.sql.
+4. If needed, edit config/config.php for your MySQL credentials and database name.
+5. Open http://localhost/safetooth in your browser.
+
+Seed Accounts
+- Admin: admin@safetooth.com / Admin@12345
+- Dentist: dentist@safetooth.com / Dentist@12345
+- Staff: staff@safetooth.com / Staff@12345
+- Patient: patient@safetooth.com / Patient@12345
+
+Notes
+- Password reset is simulated inside the app and shows a reset link after requesting it.
+- The 3D tooth visualization uses a Three.js CDN, so internet access is recommended for that library.
+- Upload folders are uploads/profiles and uploads/patients.
